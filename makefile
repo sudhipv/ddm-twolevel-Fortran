@@ -3,6 +3,7 @@ LBLAS = -lblas
 MAIN = ./a.out
 COMP = gfortran
 COMP_OPS = -O2
+VPATH = src
 
 #PETSC_DIR=/media/sudhipv/work/Phd/work/PETSc/petsc-3.9.2
 #PETSC_ARCH=arch-linux2-c-debug

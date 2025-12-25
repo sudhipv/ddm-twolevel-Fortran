@@ -7,6 +7,11 @@
 #SBATCH --job-name=TwoLevelEdited3.9.2
 #SBATCH --output=%x-%j.out
 
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+cd "$PROJECT_ROOT"
 
 #module load nixpkgs/16.09  intel/2017.1  openmpi/2.0.2  petsc/3.7.5
 module load nixpkgs/16.09  intel/2017.1  openmpi/2.0.2 

@@ -7,6 +7,8 @@ MAIN = ./a.out
 PETSC_DIR=/home/sudhipv/project/sudhipv/packages/petsc/petsc-3.9.2
 PETSC_ARCH=arch-linux2-c-opt
 
+VPATH = src
+
 include ${PETSC_DIR}/lib/petsc/conf/variables
 include ${PETSC_DIR}/lib/petsc/conf/rules
 

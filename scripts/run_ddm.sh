@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+cd "$PROJECT_ROOT"
+
 #PETSC_ARCH=/media/sudhipv/work/Phd/work/PETSc/petsc-3.9.2/arch-linux2-c-debug
 PETSC_ARCH=/media/sudhipv/work/Phd/work/PETSc/petsc-3.6.4/arch-linux2-c-debug
 
@@ -10,7 +16,7 @@ NP=50
 make all
 
 ## execute using PETSc-MPIEXEC :: named here as 'petscexec'
-${PETSC_ARCH}/bin/mpiexec -np $NP ./a.out
+${PETSC_ARCH}/bin/mpiexec -np "$NP" ./a.out
 
 ##  -log_summary                    ## PETSc Log summary
 ##  -ksp_monitor                    ## PETSc KSP iteration
