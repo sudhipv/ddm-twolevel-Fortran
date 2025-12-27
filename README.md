@@ -1,7 +1,7 @@
 # Two-Level Deterministic DDM Solver
 
 ## Overview
-This repository contains the deterministic High-Performance Uncertainty Quantification (HPUQ) two-level preconditioned conjugate gradient domain decomposition (PCGM-DDM) solver.  The code solves a steady advection-diffusion equation on partitioned meshes using PETSc-based sparse matrices, Neumann-Neumann preconditioners, and MPI for distributed solves.  The workflow is:
+This repository contains the parallel deterministic two-level Neumann-Neumann preconditioned conjugate gradient solver.  The code solves a steady advection-diffusion equation on partitioned meshes using PETSc-based sparse matrices, Neumann-Neumann preconditioners, and MPI for distributed solves.  The workflow is:
 
 1. Build a decomposed mesh with Gmsh and the provided preprocessing utilities.
 2. Assemble subdomain matrices/vector directly into PETSc objects.
